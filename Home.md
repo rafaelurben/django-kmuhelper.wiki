@@ -2,9 +2,9 @@ The `docs/` folder contains a simple user-facing documentation. This is also ava
 
 ## DeepWiki
 
-You can also find a rather good but AI-generated code wiki at https://deepwiki.com/rafaelurben/django-teamized.
+You can also find a rather good but AI-generated code wiki at https://deepwiki.com/rafaelurben/django-kmuhelper.
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/rafaelurben/django-teamized)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/rafaelurben/django-kmuhelper)
 
 > [!NOTE] 
 > **What is DeepWiki?**
